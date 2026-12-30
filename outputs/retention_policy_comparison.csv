@@ -1,0 +1,4 @@
+Policy,Customers_Contacted,Budget_Used_USD,Expected_Benefit_USD,Expected_Net_Profit_USD
+Expected Retention Value,100,1500.0,17058.6179159824,15558.6179159824
+Days Since Last Purchase,100,1500.0,0.0,-1500.0
+Churn Probability,100,1500.0,0.0,-1500.0
